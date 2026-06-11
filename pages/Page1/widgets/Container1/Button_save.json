@@ -32,7 +32,7 @@
   "mobileRightColumn": 62,
   "mobileTopRow": 33,
   "needsErrorInfo": false,
-  "onClick": "{{q_set_user.run();\nq_update_law.run();\nq_law_list.run()}}",
+  "onClick": "{{q_set_user.run();\nq_update_law.run();\nq_law_list.run();\nq_efficacy_rank.run();\nq_effectiveness.run()}}",
   "originalBottomRow": 37,
   "originalTopRow": 33,
   "parentId": "pkl5awinm7",

@@ -114,7 +114,8 @@ export default {
               const f = cfg[i];
               const val = params[f.param];
               if (!val) { continue; }
-              if (Array.isArray(val) && val.length === 0) { continue; }
+              const valArr = Array.isArray(val) ? val : [val];
+              if (valArr.length === 0) { continue; }
 
               if (f.type === 'in') {
                   where += " AND " + f.field + " IN ('" + val.map(function(v) { return v.replace(/'/g, "''"); }).join("','") + "')";

@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "  SELECT \n\t  effectiveness,\n\t  COUNT(*) as cnt\n  FROM mt_kb_law_metadata\n  WHERE effectiveness != ''\n\tGROUP BY effectiveness\n  ORDER BY cnt DESC, effectiveness",
+      "body": "SELECT \n    effectiveness,\n    COUNT(*) AS cnt\nFROM mt_kb_law_metadata\nWHERE effectiveness != '' \n  AND into_emb_state = '待入'\nGROUP BY effectiveness\nORDER BY cnt DESC, effectiveness;",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

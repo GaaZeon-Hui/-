@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "  SELECT \n\t  efficacy_rank,\n\t  COUNT(*) as cnt\n  FROM mt_kb_law_metadata\n  WHERE efficacy_rank != ''\n\tGROUP BY efficacy_rank\n  ORDER BY cnt DESC, efficacy_rank",
+      "body": "SELECT \n    efficacy_rank,\n    COUNT(*) AS cnt\nFROM mt_kb_law_metadata\nWHERE efficacy_rank != '' \n  AND into_emb_state = '待入'\nGROUP BY efficacy_rank\nORDER BY cnt DESC, efficacy_rank;",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

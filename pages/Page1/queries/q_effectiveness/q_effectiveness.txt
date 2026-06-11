@@ -1,7 +1,8 @@
-  SELECT 
-	  effectiveness,
-	  COUNT(*) as cnt
-  FROM mt_kb_law_metadata
-  WHERE effectiveness != ''
-	GROUP BY effectiveness
-  ORDER BY cnt DESC, effectiveness
+SELECT 
+    effectiveness,
+    COUNT(*) AS cnt
+FROM mt_kb_law_metadata
+WHERE effectiveness != '' 
+  AND into_emb_state = '待入'
+GROUP BY effectiveness
+ORDER BY cnt DESC, effectiveness;

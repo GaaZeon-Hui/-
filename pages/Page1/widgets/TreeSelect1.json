@@ -1,7 +1,7 @@
 {
   "accentColor": "{{appsmith.theme.colors.primaryColor}}",
-  "allowClear": false,
-  "animateLoading": false,
+  "allowClear": true,
+  "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "bottomRow": 7,
   "bottomRowBeforeCollapse": 8,
@@ -25,7 +25,7 @@
       "key": "onOptionChange"
     }
   ],
-  "expandAll": false,
+  "expandAll": true,
   "isDisabled": false,
   "isLoading": false,
   "isRequired": false,

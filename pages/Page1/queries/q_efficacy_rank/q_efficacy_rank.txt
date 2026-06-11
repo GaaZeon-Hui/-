@@ -1,7 +1,8 @@
-  SELECT 
-	  efficacy_rank,
-	  COUNT(*) as cnt
-  FROM mt_kb_law_metadata
-  WHERE efficacy_rank != ''
-	GROUP BY efficacy_rank
-  ORDER BY cnt DESC, efficacy_rank
+SELECT 
+    efficacy_rank,
+    COUNT(*) AS cnt
+FROM mt_kb_law_metadata
+WHERE efficacy_rank != '' 
+  AND into_emb_state = '待入'
+GROUP BY efficacy_rank
+ORDER BY cnt DESC, efficacy_rank;

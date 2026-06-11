@@ -31,7 +31,7 @@ export default {
           { field: 'issuing_authority', param: 'authorities', type: 'in' },
           { field: 'effectiveness', param: 'effectivenessMapped', type: 'mapped_in' },
           { field: 'title', param: 'searchText', type: 'search', searchFields: ['title', 'document_number','law_id','document_number'] },
-				  { field: 'effcacy_rank', param: 'efficacyRank', type: 'mapped_in'}
+				  { field: 'efficacy_rank', param: 'efficacyRank', type: 'mapped_in'}
       ],
 
       // ==========================================

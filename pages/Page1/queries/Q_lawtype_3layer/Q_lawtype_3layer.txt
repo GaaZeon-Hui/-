@@ -1,0 +1,9 @@
+SELECT
+      law_type,
+      entity_type,
+      trade_domain,
+      COUNT(*) as cnt
+  FROM mt_kb_law_metadata
+  WHERE into_emb_state = '待入'
+  GROUP BY law_type, entity_type, trade_domain
+  ORDER BY law_type, entity_type, trade_domain

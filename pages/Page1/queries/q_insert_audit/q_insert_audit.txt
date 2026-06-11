@@ -1,0 +1,21 @@
+  INSERT INTO mt_kb_law_appsmith_audit_log 
+	(law_id, field_name, old_value, new_value, modified_by, modified_at)
+  VALUES {{auditUtils.buildValues(
+          Table1.selectedRow,
+          {
+              title: Input_title.text,
+              law_type: Input_lawtype.text,
+              entity_type: Input_entity.text,
+              trade_domain: Input_trade.text,
+              issuing_authority: Input_authority.text,
+              document_number: Input_document.text,
+              effectiveness: Input_effectiveness.text,
+              efficacy_rank: Input_rank.text,
+              release_date: Input_release_date.text,
+              effective_date: Input_effective_date.text,
+              expiry_date: Input_expiry.text,
+              into_emb_state: Input_into_emb_state.text,
+						  tags: Input_tags.text
+          },
+          appsmith.user.email
+      )}}

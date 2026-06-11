@@ -1,0 +1,3 @@
+  SELECT attachment_url, source_url,law_id
+  FROM mt_kb_law_metadata
+  WHERE law_id = '{{Table1.selectedRow.law_id}}'

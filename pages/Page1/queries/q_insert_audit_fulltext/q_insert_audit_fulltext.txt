@@ -1,0 +1,12 @@
+  INSERT INTO mtai_serv.mt_kb_law_appsmith_audit_log
+      (law_id, field_name, old_value, new_value, modified_by, modified_at)
+  VALUES
+      {{auditUtils.buildFulltextValues(
+          q_attachment_url.data[0],
+          {
+              source_url: Input_url.text,
+              attachment_url: Input_attachment.text,
+						  
+          },
+          appsmith.user.email
+      )}}

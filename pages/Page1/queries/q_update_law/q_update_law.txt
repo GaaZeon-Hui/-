@@ -1,0 +1,16 @@
+  UPDATE mt_kb_law_metadata
+  SET title = {{treeUtils.safeVal(Input_title.text)}},
+      document_number = {{treeUtils.safeVal(Input_document.text)}},
+      issuing_authority = {{treeUtils.safeVal(Input_authority.text)}},
+      law_type = {{treeUtils.safeVal(Input_lawtype.text)}},
+      entity_type = {{treeUtils.safeVal(Input_entity.text)}},
+      trade_domain = {{treeUtils.safeVal(Input_trade.text)}},
+      effectiveness = {{treeUtils.safeVal(Input_effectiveness.text)}},
+      efficacy_rank = {{treeUtils.safeVal(Input_rank.text)}},
+      release_date = {{treeUtils.safeVal(Input_release_date.text)}},
+      effective_date = {{treeUtils.safeVal(Input_effective_date.text)}},
+      expiry_date = {{treeUtils.safeVal(Input_expiry.text)}},
+      into_emb_state = {{treeUtils.safeVal(Input_into_emb_state.text)}},
+      tags = {{treeUtils.safeVal(Input_tags.text)}},
+      updated_at = NOW()
+  WHERE law_id = '{{Table1.selectedRow.law_id}}'

@@ -1,0 +1,7 @@
+  SELECT 
+	  effectiveness,
+	  COUNT(*) as cnt
+  FROM mt_kb_law_metadata
+  WHERE effectiveness != ''
+	GROUP BY effectiveness
+  ORDER BY cnt DESC, effectiveness

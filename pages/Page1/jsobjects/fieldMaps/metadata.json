@@ -1,0 +1,28 @@
+{
+  "gitSyncId": "6a278ad8ba3c01e2efa84fac_c3c28c11-ca2d-4465-9d78-1af234f8d1bb",
+  "id": "Page1_fieldMaps",
+  "unpublishedCollection": {
+    "name": "fieldMaps",
+    "pageId": "Page1",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "myVar1",
+        "value": "[]"
+      },
+      {
+        "name": "myVar2",
+        "value": "[]"
+      },
+      {
+        "name": "maps",
+        "value": "{\n  effectiveness: {\n    '已失效': '废止或失效',\n    '已废止': '废止或失效',\n    '废止或失效': '废止或失效',\n    '已修订': '已修改',\n    '已修改': '已修改',\n    '已修正': '已修改'\n  },\n  efficacy_rank: {\n    '法律法规': '法律'\n  }\n}"
+      },
+      {
+        "name": "filters",
+        "value": "[{\n  field: 'issuing_authority',\n  param: 'authorities',\n  type: 'in'\n}, {\n  field: 'effectiveness',\n  param: 'effectivenessMapped',\n  type: 'mapped_in'\n}, {\n  field: 'title',\n  param: 'searchText',\n  type: 'search',\n  searchFields: ['title', 'document_number', 'law_id', 'document_number']\n}, {\n  field: 'effcacy_rank',\n  param: 'efficacyRank',\n  type: 'mapped_in'\n}]"
+      }
+    ]
+  }
+}

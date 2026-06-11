@@ -1,0 +1,24 @@
+{
+  "gitSyncId": "6a278ad8ba3c01e2efa84fac_62fda095-817d-461b-9303-f7cc2714f612",
+  "id": "Page1_auditUtils",
+  "unpublishedCollection": {
+    "name": "auditUtils",
+    "pageId": "Page1",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "myVar1",
+        "value": "[]"
+      },
+      {
+        "name": "myVar2",
+        "value": "[]"
+      },
+      {
+        "name": "fields",
+        "value": "['title', 'law_type', 'entity_type', 'trade_domain', 'issuing_authority', 'document_number', 'effectiveness', 'efficacy_rank', 'release_date', 'effective_date', 'expiry_date', 'tags', 'into_emb_state']"
+      }
+    ]
+  }
+}

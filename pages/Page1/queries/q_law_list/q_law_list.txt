@@ -1,0 +1,17 @@
+  SELECT
+      law_id, title, law_type, entity_type, trade_domain,
+      issuing_authority, document_number, effectiveness, efficacy_rank,
+      release_date, effective_date, expiry_date, created_at, into_emb_state,tags
+  FROM mt_kb_law_metadata
+  WHERE into_emb_state ='待入'
+    {{
+  treeUtils.buildFullWhere(
+	TreeSelect1.selectedOptionValue, { 
+	effectivenessMapped: MultiSelect1.selectedOptionValues, 
+	efficacyRank: MultiSelect2.selectedOptionValues, 
+	searchText: Input1.text
+}
+)
+}}
+  ORDER BY created_at DESC
+  LIMIT 100

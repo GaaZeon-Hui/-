@@ -1,0 +1,5 @@
+  UPDATE mt_kb_law_metadata
+  SET source_url = '{{Input_url.text}}',
+      attachment_url = '{{Input_attachment.text}}',
+      updated_at = NOW()
+  WHERE law_id = '{{Table1.selectedRow.law_id}}'

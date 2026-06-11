@@ -1,0 +1,1 @@
+SET @appsmith_user = '{{appsmith.user.email}}'

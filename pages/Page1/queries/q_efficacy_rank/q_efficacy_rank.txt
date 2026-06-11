@@ -1,0 +1,7 @@
+  SELECT 
+	  efficacy_rank,
+	  COUNT(*) as cnt
+  FROM mt_kb_law_metadata
+  WHERE efficacy_rank != ''
+	GROUP BY efficacy_rank
+  ORDER BY cnt DESC, efficacy_rank
